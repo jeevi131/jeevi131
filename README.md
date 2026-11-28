@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there 👋
 
-<!--
-**jeevi131/jeevi131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech VLSI student who enjoys exploring electronics, programming, and making things work.
 
-Here are some ideas to get you started:
+I spend my time experimenting with hardware, learning new software, and working on small projects. Lately, I've been exploring MATLAB, Simulink and Fusion 360.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tools & Tech
+
+- C, Arduino, ESP32
+- MATLAB & Simulink
+- Fusion 360 & AutoCAD
+- KiCad
+
+---
+
+### A Bit About Me
+
+- 🔧 I like learning by actually building things
+- 💻 I enjoy exploring software beyond my coursework
+- ⚡ Interested in electronics, machines, and how things work
+- 🚀 This GitHub is where I share projects, experiments, and whatever I'm learning
+
+---
+
+### Reach me
+
+- LinkedIn: http://www.linkedin.com/in/chiranjeevichinmayik
+- Email: chiranjeevikumara@gmail.com
